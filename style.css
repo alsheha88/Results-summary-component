@@ -1,0 +1,220 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-size: 62.5%;
+}
+.wrapper{
+    height: 100vh;
+    background-color: hsl(221, 100%, 96%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 0;
+}
+
+.results{
+    background: linear-gradient(to top, hsl(241, 81%, 54%), hsl(252, 100%, 67%) );
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    /* padding: 1rem; */
+    text-align: center;
+    min-height: 45%;
+    aspect-ratio: 0.69;
+    z-index: 2;
+    
+}
+.results > h3{
+    font-size: 1rem;
+    color: hsl(221, 100%, 96%);
+}
+.result-circle{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: linear-gradient(to top, hsla(241, 71.90%, 46.10%, 0.00),hsla(256, 72%, 46%, 1));
+    width: 150px;
+    height: 150px;
+}
+.result-circle h1{
+    color: white;
+    font-size: 3rem;
+
+}
+.result-circle p{
+    font-size: 0.7rem;
+    color:hsl(221, 100%, 96%);
+}
+
+.result-message{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+  
+    
+}
+.result-message h2{
+    color: white;
+    font-size: 1.5rem;
+}
+.result-message p{
+    color: white;
+    font-size: 0.8rem;
+    text-wrap: wrap;
+    width: 180px;
+    text-align: center;
+}
+.summary{
+    background-color: white;
+    z-index: 1;
+    border-top-right-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+    min-height: 45%;
+    aspect-ratio: 0.69;
+    position: relative;
+    right: 10px;
+}
+.summary h3{
+    text-align: start;
+    position: relative;
+    top: 10px;
+    right: 65px;
+    font-size: 1rem;
+}
+.reaction{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 75%;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    background-color: hsla(0, 100%, 67%, 0.155);
+}
+.reaction p{
+    font-size: 0.8rem;
+}
+.reaction span{
+    color: hsla(224, 30%, 27%, 0.698);
+}
+.reaction-score{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    color: hsl(0, 100%, 67%);
+    font-size: 0.8rem;
+}
+.memory{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 75%;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    background-color: hsl(39, 100%, 56%, 0.155) ;
+}
+.memory p{
+    font-size: 0.8rem;
+}
+.memory span{
+    color: hsla(224, 30%, 27%, 0.698);
+}
+.memory-score{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    color: hsl(39, 100%, 56%);
+    font-size: 0.8rem;
+}
+.verbal{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 75%;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    background-color: hsl(166, 100%, 37%, 0.155);
+}
+.verbal p{
+    font-size: 0.8rem;
+}
+.verbal span{
+    color: hsla(224, 30%, 27%, 0.698);
+}
+.verbal-score{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    color: hsl(166, 100%, 37%);
+    font-size: 0.8rem;
+}
+.visual{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 75%;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    background-color: hsl(234, 85%, 45%, 0.155);
+}
+.visual p{
+    font-size: 0.8rem;
+}
+.visual span{
+    color: hsla(224, 30%, 27%, 0.698);
+}
+.visual-score{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    color: hsl(234, 85%, 45%);
+    font-size: 0.8rem;
+}
+
+button{
+    border: none;
+    color: white;
+    background-color: hsl(224, 30%, 27%);
+    border-radius: 1.5rem;
+    width: 75%;
+    padding: 1rem;
+}
+
+@media(max-width: 37.6rem){
+    .wrapper{
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+    .results{
+        height: 40%;
+        width: 100%;
+        border-radius: 0 0 1rem 1rem ;
+    }
+    .summary{
+        height: 60%;
+        width: 100%;
+        border-radius: 0;
+        position: relative;
+        right: 0;
+        top: -10px;
+    }
+}
